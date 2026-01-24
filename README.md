@@ -32,7 +32,7 @@ POD coefficients a(t)
    ↓
 Autoencoder → latent state h(t)
    ↓
-Neural ODE (NODE): dh/dt = f(h, u)
+Neural ODE (NODE): dh/dt = f(h, a)
    ↓
 Gym Environment
    ↓
@@ -92,9 +92,8 @@ python NODE.py
 ```
 
 This learns:
-[
-\dot{h} = f_\theta(h, a)
-]
+
+dh/dt = f(h, a)
 
 P.S. The random action **a** used in training data generation is **required**.
 
